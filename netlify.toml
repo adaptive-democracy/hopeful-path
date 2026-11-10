@@ -64,55 +64,53 @@
 [[redirects]]
 	# Redirect default Netlify subdomain to primary domain
 	from = "https://hopefulpathway.netlify.com/*"
-	to = "https://adaptivedemocracy.institute/:splat"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
 	status = 301
 	force = true
 [[redirects]]
 	from = "https://hopefulpathway.netlify.app/*"
-	to = "https://adaptivedemocracy.institute/:splat"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
 	status = 301
 	force = true
-
-
 [[redirects]]
 	from = "https://www.hopefulpathway.blainehansen.me/*"
-	to = "https://adaptivedemocracy.institute/:splat"
-	status = 301
-	force = true
-[[redirects]]
-	from = "https://hopefulpathway.blainehansen.me/*"
-	to = "https://adaptivedemocracy.institute/:splat"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
 	status = 301
 	force = true
 
 
 [[redirects]]
 	from = "https://www.adaptivedemocracy.institute/*"
-	to = "https://adaptivedemocracy.institute/:splat"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
+	status = 301
+	force = true
+[[redirects]]
+	from = "https://adaptivedemocracy.institute/*"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
 	status = 301
 	force = true
 
 
 [[redirects]]
 	from = "https://www.persistentdemocracy.org/*"
-	to = "https://adaptivedemocracy.institute/:splat"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
 	status = 301
 	force = true
 [[redirects]]
 	from = "https://persistentdemocracy.org/*"
-	to = "https://adaptivedemocracy.institute/:splat"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
 	status = 301
 	force = true
 
 
 [[redirects]]
 	from = "https://www.persistentdemocracy.com/*"
-	to = "https://adaptivedemocracy.institute/:splat"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
 	status = 301
 	force = true
 [[redirects]]
 	from = "https://persistentdemocracy.com/*"
-	to = "https://adaptivedemocracy.institute/:splat"
+	to = "https://hopefulpathway.blainehansen.me/:splat"
 	status = 301
 	force = true
 
